@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:21:12Z",
+ "updated": "2026-12-28T19:51:27Z",
  "note": "参考値。最新・正確な金利は各金融機関の公式サイトでご確認ください。",
  "flat35": 1.84,
  "banks": [
@@ -25,7 +25,7 @@
    "variable": 1.7,
    "asof": null,
    "url": "https://www.paypay-bank.co.jp/mortgage/index.html",
-   "stale": false
+   "stale": true
   }
  ]
 }
